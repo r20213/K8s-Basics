@@ -16,6 +16,7 @@ spec:
       containers:
       - name: python-app
         image: k8s-python-app:latest
+        imagePullPolicy: Never
         ports:
         - containerPort: 8000
 
